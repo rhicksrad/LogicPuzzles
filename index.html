@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Logic Puzzles — Starter</title>
+    <meta name="description" content="A beautiful, offline-first logic puzzle starter." />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <a class="brand nav-link is-active" href="#" id="homeBtn" aria-label="Home">Home</a>
+          <span class="divider">•</span>
+          <span id="puzzleTitle" class="puzzle-title-top">Festival Booths</span>
+          <div class="menu" aria-label="Choose a puzzle">
+            <label for="puzzleSelectEasy" class="menu-label">Easy</label>
+            <select id="puzzleSelectEasy" class="select" title="Choose an easy puzzle"></select>
+            <label for="puzzleSelectMedium" class="menu-label">Medium</label>
+            <select id="puzzleSelectMedium" class="select" title="Choose a medium puzzle"></select>
+            <label for="puzzleSelectHard" class="menu-label">Hard</label>
+            <select id="puzzleSelectHard" class="select" title="Choose a hard puzzle"></select>
+            <label for="themeSelect" class="menu-label">Theme</label>
+            <select id="themeSelect" class="select" title="Choose theme"></select>
+          </div>
+        </div>
+        <div class="header-actions">
+          <button class="btn" id="resetBtn" title="Clear all marks">Reset</button>
+          <button class="btn" id="checkBtn" title="Check if your grid is correct">Submit</button>
+          <button class="btn btn-accent" id="achievementsBtn" title="View achievements">Achievements</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container main">
+      <section id="puzzle-root" class="card"></section>
+    </main>
+
+    
+
+    <div id="achievementsModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="achTitle">
+      <div class="modal">
+        <h3 id="achTitle">Achievements</h3>
+        <div id="achievementsGrid" class="achievements-grid"></div>
+        <div style="margin-top:12px; text-align:right">
+          <button class="btn" id="closeAchievements">Close</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+  </html>
+
+
